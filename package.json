@@ -1,0 +1,13 @@
+{
+  "name": "wordpress-theme-dev",
+  "version": "1.0.0",
+  "description": "Development server for WordPress theme",
+  "main": "index.php",
+  "scripts": {
+    "dev": "npx http-server . -p 3000 -c-1 --cors",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
