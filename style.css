@@ -251,13 +251,6 @@ img {
   width: 100%;
 }
 
-/* Primary Menu Background */
-ul#primary-menu {
-  background-color: white;
-  padding: 1rem;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-}
 
 /* Mobile Menu Toggle */
 .menu-toggle {
@@ -444,21 +437,6 @@ ul#primary-menu {
   transition: all 0.3s ease !important;
 }
 
-/* Specific hamburger line transformations for cross */
-.menu-toggle.active span:first-child {
-  transform: rotate(45deg) translate(5px, 5px) !important;
-  background: var(--primary-color) !important;
-}
-
-.menu-toggle.active span:nth-child(2) {
-  opacity: 0 !important;
-  transform: scale(0) !important;
-}
-
-.menu-toggle.active span:last-child {
-  transform: rotate(-45deg) translate(7px, -6px) !important;
-  background: var(--primary-color) !important;
-}
 
 /* Ensure mobile menu works on all devices */
 @media screen and (max-width: 767px) {
@@ -1207,121 +1185,4 @@ select:focus {
   .popular-tags {
     display: none;
   }
-}
-
-/* ========================================
-   NAVIGATION MENU POSITIONING FIXES
-   ======================================== */
-
-/* 1. Correctly position, size, and stack the Fixed Navigation */
-nav#site-navigation {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 64px; /* Ensure this height is set */
-    z-index: 1001; /* *** Make sure this is applied and is higher than header's z-index *** */
-    background-color: rgba(255, 255, 255, 0.98); /* Or white */
-    /* Add other necessary styles like padding/margins within the nav if needed */
-}
-
-/* --- Increased Specificity & !important for nav#site-navigation --- */
-body header#masthead nav#site-navigation,
-body .site-header nav#site-navigation,
-body header nav#site-navigation,
-body nav#site-navigation {
-    z-index: 1002 !important;
-    position: fixed !important;
-    top: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    height: 64px !important;
-    background-color: rgba(255,255,255,0.98) !important;
-    overflow-y: visible !important;
-}
-
-/* --- Extra Specificity for z-index --- */
-body nav#site-navigation,
-header nav#site-navigation,
-.site-header nav#site-navigation {
-    z-index: 1001 !important;
-}
-
-
-/* 2. *** CRITICAL: Push Main Content Down to Clear the Fixed Header *** */
-/* This rule for #primary with padding-top: 64px; is NOT being applied currently. */
-/* Ensure this rule is in your CSS file and has enough specificity. */
-body #primary {
-    padding-top: 64px !important;
-}
-body main#primary,
-body .site-main,
-.site #primary,
-#page #primary {
-    padding-top: 64px !important;
-}
-
-/* Fallback with even higher specificity if needed */
-.site #primary,
-#page #primary {
-    padding-top: 64px !important;
-}
-
-/* 3. Ensure the ul#primary-menu has a background for item visibility */
-ul#primary-menu {
-    background-color: white; /* Ensure menu items have a visible background */
-    /* You may need additional styles here if the ul should be scrollable on mobile */
-    /* or has specific layout within the 64px nav */
-}
-
-/* 3. Address the Sticky Header (HEADER#masthead) if necessary */
-/* If the sticky header's background or content is still interfering */
-/* You might need to adjust its styles, but increasing nav's z-index should help */
-/*
-header#masthead {
-    // Potentially reduce its z-index if needed, but be cautious
-    // z-index: 999;
-    // Ensure its background doesn't obscure the fixed nav
-}
-*/
-
-/* 4. Responsive Design for Mobile */
-/* Add media queries to handle mobile menu behavior */
-@media (max-width: 768px) {
-    nav#site-navigation {
-        /* Adjust height for mobile if needed */
-        height: 60px;
-    }
-    
-    #primary {
-        /* Adjust padding for mobile */
-        padding-top: 60px;
-    }
-    
-    /* Hide the tall ul and introduce mobile menu pattern if needed */
-    ul#primary-menu {
-        /* Add mobile-specific styles here if your theme uses a hamburger menu */
-    }
-}
-
-/* --- Permanent Mobile Side Menu Styles (80% Width) --- */
-@media (max-width: 768px) {
-    nav#site-navigation.menu-open ul#primary-menu,
-    body.menu-open nav#site-navigation ul#primary-menu {
-        position: fixed;
-        top: 64px;
-        left: 0;
-        width: 80%;
-        height: calc(100vh - 64px);
-        overflow-y: auto;
-        overflow-x: hidden;
-        background-color: white;
-        z-index: 10000;
-        display: block;
-        /* transition: transform 0.3s ease-in-out; */
-    }
-
-    nav#site-navigation ul#primary-menu {
-        display: none;
-    }
 }
