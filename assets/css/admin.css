@@ -1,0 +1,439 @@
+/**
+ * ColoringHub Admin Dashboard Styles
+ */
+
+.coloringhub-admin {
+    max-width: 1200px;
+}
+
+/* Statistics Grid */
+.coloringhub-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.coloringhub-stat-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.stat-content h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    color: #1f2937;
+}
+
+.stat-content p {
+    margin: 0.25rem 0 0;
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* Content Grid */
+.coloringhub-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.coloringhub-widget {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.coloringhub-widget h2 {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    color: #1f2937;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 0.5rem;
+}
+
+/* Pages List */
+.coloringhub-pages-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.coloringhub-page-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.coloringhub-page-item:last-child {
+    border-bottom: none;
+}
+
+.page-thumbnail img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.placeholder-thumbnail {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.page-details {
+    flex: 1;
+}
+
+.page-details h4 {
+    margin: 0 0 0.25rem;
+    font-size: 0.875rem;
+}
+
+.page-details h4 a {
+    text-decoration: none;
+    color: #1f2937;
+}
+
+.page-details h4 a:hover {
+    color: #8b5cf6;
+}
+
+.page-details p {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.page-stats {
+    font-size: 0.75rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Quick Actions */
+.coloringhub-quick-actions {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+}
+
+.coloringhub-quick-actions h2 {
+    margin: 0 0 1rem;
+    color: #1f2937;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Featured Posts Grid */
+.coloringhub-featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.coloringhub-featured-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.coloringhub-featured-item:hover {
+    border-color: #8b5cf6;
+    background: #f8fafc;
+}
+
+.coloringhub-featured-item input[type="checkbox"] {
+    margin-bottom: 0.5rem;
+}
+
+.featured-thumbnail img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.featured-title {
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+    line-height: 1.3;
+    display: block;
+}
+
+/* Grid Preview */
+.coloringhub-preview-section {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+}
+
+.grid-preview {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.grid-preview.grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-preview.grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-preview.grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-preview.masonry {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-auto-rows: masonry;
+}
+
+.preview-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.preview-image {
+    height: 120px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    opacity: 0.7;
+}
+
+.preview-content {
+    padding: 1rem;
+}
+
+.preview-content h4 {
+    margin: 0 0 0.5rem;
+    font-size: 0.875rem;
+    color: #1f2937;
+}
+
+.preview-content p {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* Analytics */
+.coloringhub-period-selector {
+    margin: 1rem 0 2rem;
+}
+
+.coloringhub-analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.analytics-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.analytics-card h3 {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.metric-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.metric-change {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.change.positive {
+    color: #059669;
+}
+
+.change.negative {
+    color: #dc2626;
+}
+
+.popular-categories,
+.top-downloads {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.category-item,
+.download-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.category-item:last-child,
+.download-item:last-child {
+    border-bottom: none;
+}
+
+.category-name,
+.page-title {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.category-count,
+.download-count {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .coloringhub-content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .coloringhub-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .coloringhub-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .coloringhub-featured-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+    
+    .grid-preview.grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-preview.grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Form Enhancements */
+.form-table th {
+    width: 200px;
+}
+
+.coloringhub-admin .button-primary {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    border: none;
+    text-shadow: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.coloringhub-admin .button-primary:hover {
+    background: linear-gradient(135deg, #7c3aed, #db2777);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Dashboard Notices */
+.coloringhub-admin .notice {
+    border-left: 4px solid #8b5cf6;
+}
+
+/* Scrollbar Styling */
+.coloringhub-pages-list::-webkit-scrollbar,
+.coloringhub-featured-grid::-webkit-scrollbar,
+.popular-categories::-webkit-scrollbar,
+.top-downloads::-webkit-scrollbar {
+    width: 6px;
+}
+
+.coloringhub-pages-list::-webkit-scrollbar-track,
+.coloringhub-featured-grid::-webkit-scrollbar-track,
+.popular-categories::-webkit-scrollbar-track,
+.top-downloads::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.coloringhub-pages-list::-webkit-scrollbar-thumb,
+.coloringhub-featured-grid::-webkit-scrollbar-thumb,
+.popular-categories::-webkit-scrollbar-thumb,
+.top-downloads::-webkit-scrollbar-thumb {
+    background: #8b5cf6;
+    border-radius: 3px;
+}
+
+.coloringhub-pages-list::-webkit-scrollbar-thumb:hover,
+.coloringhub-featured-grid::-webkit-scrollbar-thumb:hover,
+.popular-categories::-webkit-scrollbar-thumb:hover,
+.top-downloads::-webkit-scrollbar-thumb:hover {
+    background: #7c3aed;
+}
