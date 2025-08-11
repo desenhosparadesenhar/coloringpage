@@ -1,0 +1,18 @@
+SCREENSHOT REQUIREMENTS FOR COLORINGHUB THEME
+
+The screenshot.png file should be 1200x900 pixels and show the homepage design.
+
+To create this screenshot:
+1. Take a screenshot of the ColoringHub homepage
+2. Crop/resize to exactly 1200x900 pixels
+3. Save as screenshot.png in the theme root directory
+
+The screenshot should showcase:
+- The beautiful gradient hero section
+- Navigation with the ColoringHub logo
+- Featured coloring page cards
+- Mobile-responsive design elements
+- The purple/pink color scheme
+- Search functionality
+
+This file helps users preview the theme in WordPress admin before activation.
